@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.5 (2026-12-27)
+
+- DSH 0.4.0-rc.1 compatibility: migrate the timer service key from `timer` to `std:timer` (DSH 0.4 moved the vendored Timer service to the `std:` namespace and no longer activates plugins that inject `timer`), so the client module activates again.
+- Widen `engines.dsh` to accept the 0.4 release line.
+
 ## 1.2.4 (2026-12-22)
 
 - DSH 0.3.0-rc.4 compatibility: request the `conversation` facet when retaining the side Session for rendering, so its Conversation snapshot is assembled and the side transcript renders again.

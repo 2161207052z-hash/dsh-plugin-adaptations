@@ -8,6 +8,24 @@
       "upstream": "https://github.com/xlennart/dsh-side-chat",
       "versions": [
         {
+          "version": "1.2.5",
+          "dsh": "0.4.0-rc.1",
+          "date": "2026-12-27",
+          "status": "verified",
+          "release": "dsh-side-chat-v1.2.5",
+          "files": {
+            "tgz": "plugins/dsh-side-chat/1.2.5/xlennart-dsh-side-chat-1.2.5.tgz",
+            "patch": "plugins/dsh-side-chat/1.2.5/dsh-side-chat-dsh-0.4.0-rc.1.patch",
+            "screenshot": "plugins/dsh-side-chat/1.2.5/dsh-side-chat-verification.png",
+            "sums": "plugins/dsh-side-chat/1.2.5/SHA256SUMS.txt"
+          },
+          "sha256": {
+            "tgz": "4c399fac610e5ae75813bf4f314f73206baa38c2545b289eb8f9989cbdb88517",
+            "patch": "ce0f1feb84d369c9fffa5a08e7f6c26ca9015d7b36dde5fd4ec772083e326dd5",
+            "screenshot": "8529d892d3ffe68a1e3f5fb0a84989cbcb7b60d3741a7b8b92fce4510f9ed1bc"
+          }
+        },
+        {
           "version": "1.2.4",
           "dsh": "0.3.0-rc.4",
           "date": "2026-12-22",
