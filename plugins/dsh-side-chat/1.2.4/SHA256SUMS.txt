@@ -1,0 +1,3 @@
+33777760a4c3b0428ef52802b1785d39179473a57d53beae30840d2749c13db2  xlennart-dsh-side-chat-1.2.4.tgz
+0645b2ee4a8035fa1f4c137a5d398283b20b2c0d6fc5a97b37271e04b575f7a6  dsh-side-chat-dsh-0.3.0-rc.4.patch
+3624e59a29766a3ed864c996ad7cdbed537b2aa99d900bae66f70884aac6cf9b  dsh-side-chat-verification.png

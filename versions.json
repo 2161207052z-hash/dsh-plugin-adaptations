@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-27",
+  "plugins": [
+    {
+      "id": "dsh-side-chat",
+      "package": "@xlennart/dsh-side-chat",
+      "upstream": "https://github.com/xlennart/dsh-side-chat",
+      "versions": [
+        {
+          "version": "1.2.4",
+          "dsh": "0.3.0-rc.4",
+          "date": "2026-12-22",
+          "status": "verified",
+          "release": "dsh-side-chat-v1.2.4",
+          "files": {
+            "tgz": "plugins/dsh-side-chat/1.2.4/xlennart-dsh-side-chat-1.2.4.tgz",
+            "patch": "plugins/dsh-side-chat/1.2.4/dsh-side-chat-dsh-0.3.0-rc.4.patch"
+          },
+          "sha256": {
+            "tgz": "33777760a4c3b0428ef52802b1785d39179473a57d53beae30840d2749c13db2",
+            "patch": "0645b2ee4a8035fa1f4c137a5d398283b20b2c0d6fc5a97b37271e04b575f7a6"
+          }
+        }
+      ]
+    }
+  ]
+}
